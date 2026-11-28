@@ -1,0 +1,11 @@
+﻿import { Simulation } from "eecircuit-engine";
+console.log("creating");
+const sim = new Simulation();
+console.log("starting");
+const t = Date.now();
+await sim.start();
+console.log("started in", Date.now()-t, "ms");
+sim.setNetList("test\nV1 1 0 DC 5\nR1 1 0 1k\n.op\n.end\n");
+const r = await sim.runSim();
+console.log("ran", r.data.map(d=>d.name));
+console.log(sim.getError());

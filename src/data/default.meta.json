@@ -1,0 +1,20 @@
+{
+  "flashBytes": 8366,
+  "timings": {
+    "cc1plus:initMs": 182.8923,
+    "headersFsMs": 867.6556,
+    "cc1plus:runMs": 393.5116999999998,
+    "cc1plus:totalMs": 1444.4817,
+    "avr-as:initMs": 22.07230000000004,
+    "avr-as:runMs": 14.71550000000002,
+    "avr-as:totalMs": 37.497899999999845,
+    "avr-ld:initMs": 20.446100000000115,
+    "linkInputsFsMs": 116.34799999999996,
+    "avr-ld:runMs": 62.40820000000008,
+    "avr-ld:totalMs": 199.3871999999999,
+    "avr-objcopy:initMs": 15.867200000000139,
+    "avr-objcopy:runMs": 10.004200000000083,
+    "avr-objcopy:totalMs": 26.564600000000155,
+    "totalMs": 1740.1718999999998
+  }
+}
